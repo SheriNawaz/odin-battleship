@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battleship</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+        <div class="game-container">
+        <h1>⚓ Battleship ⚓</h1>
+        <div class="message" id="message">Place your ships!</div>
+        
+        <div class="controls">
+            <button id="rotateBtn">Rotate Ship (Horizontal)</button>
+            <button id="randomBtn">Random Placement</button>
+            <button id="resetBtn">New Game</button>
+        </div>
+
+        <div class="boards-container">
+            <div class="board-section">
+                <div class="board-title">Your Fleet</div>
+                <div class="gameboard" id="playerBoard"></div>
+                <div class="ship-list" id="playerShips"></div>
+            </div>
+
+            <div class="board-section">
+                <div class="board-title">Enemy Waters</div>
+                <div class="gameboard" id="computerBoard"></div>
+                <div class="ship-list" id="computerShips"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-over" id="gameOver">
+        <div class="game-over-content">
+            <h2 id="winnerText">Victory!</h2>
+            <p id="winnerMessage"></p>
+            <button onclick="location.reload()">Play Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
